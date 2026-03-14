@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-10-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我把每次开工前的准备动作固定下来后，拖延少了很多",
+  "core_topic": "开工仪式与启动阻力降低",
+  "audience": "容易拖延的人、创作者、远程工作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "很多拖延不是不想做，是启动成本太高",
+    "开始前那几分钟，常常决定你今天能不能顺起来",
+    "如果一件事总难开始，先别怪自己，先改启动动作"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头给坐在工位上迟迟点不开文档的画面。",
+      "情绪上多给被理解感。",
+      "结尾给一个简单开工仪式。"
+    ],
+    "wechat": [
+      "写启动阻力、情境设计、固定动作。",
+      "正文按为什么难开始和怎么降门槛推进。",
+      "结尾给 3 步例程。"
+    ],
+    "video-script": [
+      "第一句就说你不是懒，你只是太难开始。",
+      "语气安抚和点醒结合。",
+      "最后落在先让自己容易开始。"
+    ]
+  }
+}

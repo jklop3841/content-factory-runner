@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-05-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我把重复决策砍掉之后，终于没那么容易累了",
+  "core_topic": "减少重复决策与默认流程",
+  "audience": "管理者、运营、自由职业者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "很多累不是体力累，是一天做了太多小决定",
+    "能默认的就别每次重选",
+    "你不是事太多，是小决定太碎"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用一天里做太多小决定的烦躁感切入。",
+      "多写默认选项和固定动作。",
+      "结尾鼓励先给一个动作设默认值。"
+    ],
+    "wechat": [
+      "解释重复决策为什么耗注意力。",
+      "展开默认流程、模板、SOP 的关系。",
+      "结尾给试点场景。"
+    ],
+    "video-script": [
+      "开头就说你不是做事累，是一直在做小决定。",
+      "节奏偏点醒式。",
+      "最后落在默认值是效率朋友。"
+    ]
+  }
+}

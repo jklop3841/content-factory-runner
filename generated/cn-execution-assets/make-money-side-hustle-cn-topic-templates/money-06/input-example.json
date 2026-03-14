@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-06-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "我后来才知道，副业做内容不是为了涨粉，是为了减少解释成本",
+  "core_topic": "内容引流与成交前置教育",
+  "audience": "咨询型个体、内容服务者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "内容真正的用处，不是热闹，是提前筛选客户",
+    "会成交的内容，往往先替你解释了大部分问题",
+    "副业内容不是天天输出，是持续降低解释成本"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头先反常识：不是为了涨粉。",
+      "用聊十次解释十次的场景增强真实感。",
+      "结尾鼓励先写客户最常问的。"
+    ],
+    "wechat": [
+      "写内容到咨询再到成交的逻辑链。",
+      "要有逻辑，不要只喊流量。",
+      "可补前置筛选机制。"
+    ],
+    "video-script": [
+      "开头一句就颠覆认知。",
+      "语气像经验之谈。",
+      "最后落在解释成本。"
+    ]
+  }
+}

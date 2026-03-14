@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-06-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "我见过很多独立开发者最贵的错误，是一开始把产品做太重",
+  "core_topic": "独立开发 MVP 过重",
+  "audience": "独立开发新手、技术创业者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "产品太重，常常还没上线就把自己拖累了",
+    "不是功能越多越稳，很多时候是越重越难活",
+    "轻一点上线，比重一点幻想更现实"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头直接写还没上线人先累了。",
+      "重幻想和轻现实的反差要明显。",
+      "结尾用先做能活的版本收口。"
+    ],
+    "wechat": [
+      "讲 MVP、验证、资源约束和速度。",
+      "解释为什么重会拖死自己。",
+      "结尾给判断是否做太重的标准。"
+    ],
+    "video-script": [
+      "第一句就说很多产品不是做死的，是做重的。",
+      "判断感要强。",
+      "最后落在先上线。"
+    ]
+  }
+}

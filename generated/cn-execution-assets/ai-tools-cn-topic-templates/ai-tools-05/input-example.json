@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-05-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "以前做竞品分析要半天，现在我先让 AI 帮我把盘面拉平",
+  "core_topic": "AI 辅助竞品分析与定位拆解",
+  "audience": "产品、市场、独立开发者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "竞品分析最耗的不是搜，是最后没判断",
+    "AI 适合先拉平信息，不适合替你做结论",
+    "真正拉开差距的是你最后决定不做什么"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头先吐槽抄功能表的低效感。",
+      "多写现在怎么更快拉出全景。",
+      "结尾用别再只抄表格收口。"
+    ],
+    "wechat": [
+      "把信息层、判断层、决策层写清楚。",
+      "不要写成信息搬运。",
+      "必须有定位判断。"
+    ],
+    "video-script": [
+      "先说以前最蠢的一步。",
+      "多用不是 X 而是 Y 的句式。",
+      "最后给一个鲜明方法论。"
+    ]
+  }
+}

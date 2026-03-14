@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-01-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "真正能赚钱的副业，往往不是你最想做的那个",
+  "core_topic": "从技能到服务单的副业转化",
+  "audience": "上班族、副业新手",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "很多人副业做不起来，不是执行差，是方向错了",
+    "别人最急的需求，往往比你的热爱更容易先成交",
+    "副业第一步不是梦想，是先跑出第一单"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头直接打破副业幻想。",
+      "要现实，但不能把人写丧。",
+      "结尾鼓励先做小服务试单。"
+    ],
+    "wechat": [
+      "讲清技能、需求、报价、交付链路。",
+      "顺手给一个最小变现动作。",
+      "不要只喊口号。"
+    ],
+    "video-script": [
+      "第一句就挑战错误认知。",
+      "语气像点醒，不像鸡汤。",
+      "最后收在先卖出去。"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-10-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "我把周报改成半自动之后，终于不再每周复制粘贴人生",
+  "core_topic": "AI 日报周报自动汇总",
+  "audience": "团队成员、管理者、项目协调人",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "周报最累的不是写，是每周重新回忆自己做了什么",
+    "AI 帮我做的不是润色，是先把工作线索捞出来",
+    "这套流程让周报终于像复盘，不像流水账"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用又到写周报的痛感。",
+      "突出不用再翻聊天记录。",
+      "结尾强调今天就能装进自己工作。"
+    ],
+    "wechat": [
+      "讲清数据来源、汇总逻辑、人工补充。",
+      "强调这不是偷懒，是提高复盘质量。",
+      "适合补一个适用团队范围。"
+    ],
+    "video-script": [
+      "开头写周五晚上的周报场景。",
+      "语气像工作解脱。",
+      "最后落在复制粘贴人生结束了。"
+    ]
+  }
+}

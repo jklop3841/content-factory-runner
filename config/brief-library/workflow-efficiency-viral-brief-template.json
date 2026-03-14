@@ -1,0 +1,64 @@
+{
+  "template_name": "workflow-efficiency-viral-brief",
+  "category": "workflow-efficiency",
+  "use_case": "Create viral content around systems, templates, automations, workspace design, or process upgrades that save time or reduce chaos.",
+  "user_intent": "Create a viral content pack about a workflow or system that makes work cleaner, faster, or more repeatable.",
+  "core_topic": "Replace with the workflow system or efficiency mechanism",
+  "audience": "operators, managers, builders, creators, heavy computer users",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "The real productivity gain came from structure, not hustle",
+    "This workflow removed repeated decisions",
+    "A clean system beats motivation every time",
+    "Most inefficiency comes from invisible process debt"
+  ],
+  "product_or_offer": {
+    "name": "Replace with workflow name or system name",
+    "type": "workflow | template | workspace | automation",
+    "payoff": "What repetitive pain or time waste is removed"
+  },
+  "topic_facts": [
+    {
+      "title": "Replace with a grounded process fact",
+      "source": "internal workflow, tracked habit, or documented before/after",
+      "owner": "operator",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "One grounded fact about time saved, errors reduced, or reuse gained"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "Start from a repeated annoyance that drains energy",
+      "tension_pattern": "daily friction versus stable system",
+      "pacing": "pain, diagnosis, system, payoff",
+      "cta_logic": "save this and rebuild your own workflow",
+      "scene_entry": "open from a real desk, inbox, or task scene"
+    }
+  ],
+  "platform_rules": [
+    {
+      "platform": "xiaohongshu",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Lead with the friction and then show the cleaner system quickly."
+    },
+    {
+      "platform": "wechat",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Explain the process logic so the reader understands why the system works."
+    },
+    {
+      "platform": "video-script",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Make the workflow visible through short scenes and fast payoff."
+    }
+  ]
+}

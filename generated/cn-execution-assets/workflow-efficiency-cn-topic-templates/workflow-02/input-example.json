@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-02-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我把每天最烦的切换成本砍掉后，工作突然顺了很多",
+  "core_topic": "上下文切换成本与任务分区",
+  "audience": "多任务人群、重度电脑工作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "很多疲惫不是工作量大，是切换太多",
+    "真正偷走效率的，经常不是任务本身，而是切换成本",
+    "你不是不会做事，你是一天里重启自己太多次"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用消息一来就断、回来又忘了做到哪切入。",
+      "强调不是懒，是切换过多。",
+      "结尾给一个分区动作。"
+    ],
+    "wechat": [
+      "写上下文切换为什么伤脑力。",
+      "讲批量处理和通知隔离等方法。",
+      "结尾给结构化流程。"
+    ],
+    "video-script": [
+      "开头就说你可能不是忙，是一直被打断。",
+      "多用短句和具体场景。",
+      "最后落在少切一次顺很多。"
+    ]
+  }
+}

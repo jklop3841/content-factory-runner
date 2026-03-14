@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-02-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "我把客服高频回复半自动化后，终于不再一天解释同一件事 20 次",
+  "core_topic": "AI 客服知识库与辅助回复",
+  "audience": "私域运营、电商、小团队老板",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "很多客服不是单量大，是重复问题太多",
+    "省下来的不是字，是注意力",
+    "小团队最该先自动化的，往往就是高频解释"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头先写半夜还在回消息的情绪。",
+      "强调人少也能上这套流程。",
+      "结尾用先喂前 20 个高频问题收口。"
+    ],
+    "wechat": [
+      "讲知识库、自动答复、人工兜底三层。",
+      "顺手写不能完全交给 AI 的场景。",
+      "让读者看到风险边界。"
+    ],
+    "video-script": [
+      "一开口就丢出重复回复次数。",
+      "保持口语化和运营实战感。",
+      "最后一句落在终于不用重复解释。"
+    ]
+  }
+}

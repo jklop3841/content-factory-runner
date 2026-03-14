@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-07-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "我把简历初筛半自动化后，终于不用一份份硬看了",
+  "core_topic": "AI 简历初筛与岗位匹配",
+  "audience": "招聘、创业公司、团队负责人",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "筛简历最耗的不是时间，是判断力被重复消耗",
+    "AI 不能替你拍板，但很适合做第一层过滤",
+    "人该把精力留给面试，不是机械筛选"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用一天看几十份简历的画面。",
+      "强调减少重复劳动。",
+      "结尾鼓励先从一个岗位试起。"
+    ],
+    "wechat": [
+      "讲清筛选条件、误伤风险、人工复核。",
+      "更像团队经验复盘，不像广告。",
+      "写哪些岗位不适合这样筛。"
+    ],
+    "video-script": [
+      "开头先丢出看简历数量。",
+      "保持复盘感。",
+      "最后落在人做判断，AI 先过滤。"
+    ]
+  }
+}

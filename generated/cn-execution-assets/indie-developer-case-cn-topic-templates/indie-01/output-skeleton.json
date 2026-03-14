@@ -1,0 +1,222 @@
+{
+  "router": {
+    "module": "router",
+    "core_topic": "独立开发者的分发困境",
+    "goal": "authority",
+    "audience": "独立开发者、技术创作者",
+    "mode": "controlled-step",
+    "variants": [
+      "xiaohongshu",
+      "wechat",
+      "video-script"
+    ],
+    "assumptions": [
+      "如用户未补充事实，必须显式标记待验证项"
+    ]
+  },
+  "retriever": {
+    "module": "retriever",
+    "fresh_topic_facts": [
+      {
+        "title": "真实事实标题",
+        "source": "真实来源",
+        "owner": "来源主体",
+        "timestamp": "YYYY-MM-DD",
+        "fact": "真实事实"
+      }
+    ],
+    "traffic_logic_examples": [
+      {
+        "hook": "做产品不难，难的是有人看见",
+        "tension_pattern": "旧方式 vs 新方式",
+        "pacing": "hook -> tension -> mechanism -> payoff",
+        "cta_logic": "收藏 / 转发 / 评论",
+        "scene_entry": "真实工作或生活场景"
+      }
+    ],
+    "platform_constraints": [
+      {
+        "platform": "xiaohongshu",
+        "timestamp": "YYYY-MM-DD",
+        "owner": "manual",
+        "rule": "开头直接写做了很久但几乎没人知道。"
+      },
+      {
+        "platform": "wechat",
+        "timestamp": "YYYY-MM-DD",
+        "owner": "manual",
+        "rule": "写产品、分发、验证之间的关系。"
+      },
+      {
+        "platform": "video-script",
+        "timestamp": "YYYY-MM-DD",
+        "owner": "manual",
+        "rule": "开头一句就点破输在没人看到。"
+      }
+    ]
+  },
+  "pattern-extractor": {
+    "module": "pattern-extractor",
+    "reusable_logic": [
+      {
+        "hook_mechanic": "反常识 / 冲突 / 结果前置",
+        "tension_pattern": "旧方式的问题被新方法解决",
+        "pacing_rhythm": "快开头 + 中段解释 + 结尾 CTA",
+        "scene_entry_method": "先给真实场景再给方法",
+        "cta_logic": "让用户产生收藏或转发动机"
+      }
+    ]
+  },
+  "planner": {
+    "module": "planner",
+    "main_spine": [
+      "开头钩子",
+      "真实场景",
+      "问题升级",
+      "方法或机制",
+      "结果或收益",
+      "CTA"
+    ],
+    "source_anchors": [
+      {
+        "title": "请填真实事实标题",
+        "source": "请填来源",
+        "timestamp": "YYYY-MM-DD"
+      }
+    ],
+    "promise": "读者会快速理解这个主题为什么值得关注",
+    "payoff": "读者能得到一个明确方法、判断或行动方向",
+    "variant_adaptations": [
+      {
+        "variant": "xiaohongshu",
+        "angle": "做产品不难，难的是有人看见",
+        "hook_direction": "前 1 到 3 行快速抓人",
+        "structure_notes": [
+          "开头直接写做了很久但几乎没人知道。",
+          "要有一点戳醒感，但别太打击人。",
+          "结尾落在产品和分发要一起设计。"
+        ]
+      },
+      {
+        "variant": "wechat",
+        "angle": "很多独立开发者以为问题在功能，其实问题在分发",
+        "hook_direction": "用 thesis 先立观点",
+        "structure_notes": [
+          "写产品、分发、验证之间的关系。",
+          "不要停留在鸡汤。",
+          "结尾给一个最小分发动作。"
+        ]
+      },
+      {
+        "variant": "video-script",
+        "angle": "没有分发的产品，很容易一直自我感动",
+        "hook_direction": "一句话 tension 先打出去",
+        "structure_notes": [
+          "开头一句就点破输在没人看到。",
+          "像在纠偏，不像在安慰。",
+          "最后落在先让人看见。"
+        ]
+      }
+    ]
+  },
+  "writer": {
+    "module": "writer",
+    "drafts": [
+      {
+        "variant": "xiaohongshu",
+        "title_candidates": [
+          "标题 1",
+          "标题 2",
+          "标题 3"
+        ],
+        "hook_candidates": [
+          "开头 1",
+          "开头 2"
+        ],
+        "final_angle": "做产品不难，难的是有人看见",
+        "body": "这里填写小红书正文",
+        "cta": "收藏 / 评论 / 私信 / 照着试",
+        "supporting_fields": {
+          "hashtags": [
+            "#示例1",
+            "#示例2"
+          ],
+          "cover_copy": "封面短句"
+        }
+      },
+      {
+        "variant": "wechat",
+        "title_candidates": [
+          "标题 1",
+          "标题 2",
+          "标题 3"
+        ],
+        "hook_candidates": [
+          "开头 1",
+          "开头 2"
+        ],
+        "final_angle": "很多独立开发者以为问题在功能，其实问题在分发",
+        "body": "这里填写公众号正文",
+        "cta": "总结 / 行动建议 / 下一步",
+        "supporting_fields": {
+          "summary": "摘要",
+          "section_headers": [
+            "小标题 1",
+            "小标题 2",
+            "小标题 3"
+          ]
+        }
+      },
+      {
+        "variant": "video-script",
+        "title_candidates": [
+          "标题 1",
+          "标题 2",
+          "标题 3"
+        ],
+        "hook_candidates": [
+          "开头 1",
+          "开头 2"
+        ],
+        "final_angle": "没有分发的产品，很容易一直自我感动",
+        "body": "这里填写口播稿正文",
+        "cta": "关注 / 收藏 / 转发 / 试一下",
+        "supporting_fields": {
+          "beat_outline": [
+            "beat 1",
+            "beat 2",
+            "beat 3"
+          ],
+          "on_screen_text": [
+            "屏幕字 1",
+            "屏幕字 2"
+          ]
+        }
+      }
+    ]
+  },
+  "checker-auditor": {
+    "module": "checker-auditor",
+    "quality": {
+      "hook_strength": "pass|warn|fail",
+      "platform_fit": "pass|warn|fail",
+      "freshness_confidence": "pass|warn|fail",
+      "source_traceability": "pass|warn|fail",
+      "originality": "pass|warn|fail",
+      "anti_generic_tone": "pass|warn|fail",
+      "promise_payoff_match": "pass|warn|fail"
+    },
+    "issues": [
+      "列出真实问题"
+    ],
+    "escalate_to_audit": false,
+    "strongest_variant": "xiaohongshu|wechat|video-script",
+    "weakest_variant": "xiaohongshu|wechat|video-script",
+    "recommendation": "这里填写是否需要人工复核"
+  },
+  "summary": {
+    "produced": "已完成 6 阶段输出",
+    "remaining_validation": "事实、时间、平台规则是否最新",
+    "audit_recommended": false
+  }
+}

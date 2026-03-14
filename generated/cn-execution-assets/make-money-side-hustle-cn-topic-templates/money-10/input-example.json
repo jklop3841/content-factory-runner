@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-10-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "副业最危险的陷阱，不是赚不到钱，是一开始就把自己做得太累",
+  "core_topic": "副业可持续性与精力管理",
+  "audience": "上班兼职人群、长期副业经营者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "很多副业不是死于没收益，是死于太累",
+    "副业要能长期做，先别让自己每周崩一次",
+    "你需要的不是更拼，而是更轻的结构"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用下班后继续熬夜做副业的画面。",
+      "情绪上多给理解感。",
+      "结尾给减重动作，不要打鸡血。"
+    ],
+    "wechat": [
+      "写节奏、边界、任务设计。",
+      "强调副业需要可持续结构。",
+      "结尾给一个简化流程。"
+    ],
+    "video-script": [
+      "第一句就说副业不是第二份折磨。",
+      "语气成熟一点。",
+      "最后落在先活下来。"
+    ]
+  }
+}

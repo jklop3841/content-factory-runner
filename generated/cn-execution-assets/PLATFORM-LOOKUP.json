@@ -1,0 +1,38 @@
+{
+  "xiaohongshu": {
+    "priority_families": [
+      "ai-tools-cn-topic-templates",
+      "workflow-efficiency-cn-topic-templates",
+      "make-money-side-hustle-cn-topic-templates"
+    ],
+    "selection_bias": [
+      "pain-first-hook",
+      "high-save-value",
+      "old-vs-new-contrast"
+    ]
+  },
+  "wechat": {
+    "priority_families": [
+      "workflow-efficiency-cn-topic-templates",
+      "indie-developer-case-cn-topic-templates",
+      "ai-tools-cn-topic-templates"
+    ],
+    "selection_bias": [
+      "argument-depth",
+      "narrative-arc",
+      "evidence-friendly-angle"
+    ]
+  },
+  "video-script": {
+    "priority_families": [
+      "ai-tools-cn-topic-templates",
+      "make-money-side-hustle-cn-topic-templates",
+      "indie-developer-case-cn-topic-templates"
+    ],
+    "selection_bias": [
+      "high-contrast-opening",
+      "spoken-rhythm",
+      "fast-payoff"
+    ]
+  }
+}

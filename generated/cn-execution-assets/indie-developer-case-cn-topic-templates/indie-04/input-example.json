@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-04-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "独立开发最容易忽略的一步，其实是把产品写清楚",
+  "core_topic": "产品表达与 landing page 清晰度",
+  "audience": "独立开发者、微 SaaS 制作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "很多产品不是不够好，是用户没看懂",
+    "会写清楚产品，本身就是竞争力",
+    "首页说不明白，再多功能也很难转化"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用别人看了网站还是不知道你做什么切入。",
+      "更像运营问题而不是文案技巧。",
+      "结尾鼓励重写首页第一屏。"
+    ],
+    "wechat": [
+      "讲表达清晰度和转化关系。",
+      "用读者视角拆首页更有效。",
+      "结尾给表达自检框架。"
+    ],
+    "video-script": [
+      "开头就说产品不是没人要，可能只是没人看懂。",
+      "句子尽量短。",
+      "最后落在讲明白本身就是增长。"
+    ]
+  }
+}

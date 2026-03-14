@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-07-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我把 SOP 写出来之后，团队终于不再靠默契硬撑",
+  "core_topic": "SOP 文档化与团队协作稳定性",
+  "audience": "团队负责人、创业者、运营",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "很多团队乱，不是人不行，是流程只活在脑子里",
+    "默契能撑一阵，SOP 才能撑久",
+    "SOP 不是官僚，是帮团队少浪费"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用每次都要重新教一遍的烦躁切入。",
+      "强调 SOP 是减负，不是加流程。",
+      "结尾鼓励先写一个最常出错流程。"
+    ],
+    "wechat": [
+      "写培训成本、出错成本、协作成本。",
+      "对比脑中流程和可交接流程。",
+      "结尾给最小 SOP 模板。"
+    ],
+    "video-script": [
+      "开头一句：团队最怕的不是不会，是每次重来。",
+      "保持组织经验感。",
+      "最后落在把流程从脑子里搬出来。"
+    ]
+  }
+}

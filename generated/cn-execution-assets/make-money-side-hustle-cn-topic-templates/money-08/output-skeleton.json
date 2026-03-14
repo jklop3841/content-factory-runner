@@ -1,0 +1,222 @@
+{
+  "router": {
+    "module": "router",
+    "core_topic": "副业复购与重复成交机制",
+    "goal": "authority",
+    "audience": "自由职业者、个体经营者",
+    "mode": "controlled-step",
+    "variants": [
+      "xiaohongshu",
+      "wechat",
+      "video-script"
+    ],
+    "assumptions": [
+      "如用户未补充事实，必须显式标记待验证项"
+    ]
+  },
+  "retriever": {
+    "module": "retriever",
+    "fresh_topic_facts": [
+      {
+        "title": "真实事实标题",
+        "source": "真实来源",
+        "owner": "来源主体",
+        "timestamp": "YYYY-MM-DD",
+        "fact": "真实事实"
+      }
+    ],
+    "traffic_logic_examples": [
+      {
+        "hook": "一次成交不难，难的是客户还愿意再来",
+        "tension_pattern": "旧方式 vs 新方式",
+        "pacing": "hook -> tension -> mechanism -> payoff",
+        "cta_logic": "收藏 / 转发 / 评论",
+        "scene_entry": "真实工作或生活场景"
+      }
+    ],
+    "platform_constraints": [
+      {
+        "platform": "xiaohongshu",
+        "timestamp": "YYYY-MM-DD",
+        "owner": "manual",
+        "rule": "开头打破爆单幻觉。"
+      },
+      {
+        "platform": "wechat",
+        "timestamp": "YYYY-MM-DD",
+        "owner": "manual",
+        "rule": "拆成交、交付、复购、转介绍链路。"
+      },
+      {
+        "platform": "video-script",
+        "timestamp": "YYYY-MM-DD",
+        "owner": "manual",
+        "rule": "开头就否定爆一次就是成功。"
+      }
+    ]
+  },
+  "pattern-extractor": {
+    "module": "pattern-extractor",
+    "reusable_logic": [
+      {
+        "hook_mechanic": "反常识 / 冲突 / 结果前置",
+        "tension_pattern": "旧方式的问题被新方法解决",
+        "pacing_rhythm": "快开头 + 中段解释 + 结尾 CTA",
+        "scene_entry_method": "先给真实场景再给方法",
+        "cta_logic": "让用户产生收藏或转发动机"
+      }
+    ]
+  },
+  "planner": {
+    "module": "planner",
+    "main_spine": [
+      "开头钩子",
+      "真实场景",
+      "问题升级",
+      "方法或机制",
+      "结果或收益",
+      "CTA"
+    ],
+    "source_anchors": [
+      {
+        "title": "请填真实事实标题",
+        "source": "请填来源",
+        "timestamp": "YYYY-MM-DD"
+      }
+    ],
+    "promise": "读者会快速理解这个主题为什么值得关注",
+    "payoff": "读者能得到一个明确方法、判断或行动方向",
+    "variant_adaptations": [
+      {
+        "variant": "xiaohongshu",
+        "angle": "一次成交不难，难的是客户还愿意再来",
+        "hook_direction": "前 1 到 3 行快速抓人",
+        "structure_notes": [
+          "开头打破爆单幻觉。",
+          "强调长期感和可持续。",
+          "结尾用别只盯首单收口。"
+        ]
+      },
+      {
+        "variant": "wechat",
+        "angle": "稳定赚钱靠的不是爆发，是重复成交",
+        "hook_direction": "用 thesis 先立观点",
+        "structure_notes": [
+          "拆成交、交付、复购、转介绍链路。",
+          "让读者看到稳定化逻辑。",
+          "结尾给一个后续动作建议。"
+        ]
+      },
+      {
+        "variant": "video-script",
+        "angle": "你不是每次重新找客户，而是想办法让老客户回来",
+        "hook_direction": "一句话 tension 先打出去",
+        "structure_notes": [
+          "开头就否定爆一次就是成功。",
+          "语气像纠偏。",
+          "最后落在稳定才是安全感。"
+        ]
+      }
+    ]
+  },
+  "writer": {
+    "module": "writer",
+    "drafts": [
+      {
+        "variant": "xiaohongshu",
+        "title_candidates": [
+          "标题 1",
+          "标题 2",
+          "标题 3"
+        ],
+        "hook_candidates": [
+          "开头 1",
+          "开头 2"
+        ],
+        "final_angle": "一次成交不难，难的是客户还愿意再来",
+        "body": "这里填写小红书正文",
+        "cta": "收藏 / 评论 / 私信 / 照着试",
+        "supporting_fields": {
+          "hashtags": [
+            "#示例1",
+            "#示例2"
+          ],
+          "cover_copy": "封面短句"
+        }
+      },
+      {
+        "variant": "wechat",
+        "title_candidates": [
+          "标题 1",
+          "标题 2",
+          "标题 3"
+        ],
+        "hook_candidates": [
+          "开头 1",
+          "开头 2"
+        ],
+        "final_angle": "稳定赚钱靠的不是爆发，是重复成交",
+        "body": "这里填写公众号正文",
+        "cta": "总结 / 行动建议 / 下一步",
+        "supporting_fields": {
+          "summary": "摘要",
+          "section_headers": [
+            "小标题 1",
+            "小标题 2",
+            "小标题 3"
+          ]
+        }
+      },
+      {
+        "variant": "video-script",
+        "title_candidates": [
+          "标题 1",
+          "标题 2",
+          "标题 3"
+        ],
+        "hook_candidates": [
+          "开头 1",
+          "开头 2"
+        ],
+        "final_angle": "你不是每次重新找客户，而是想办法让老客户回来",
+        "body": "这里填写口播稿正文",
+        "cta": "关注 / 收藏 / 转发 / 试一下",
+        "supporting_fields": {
+          "beat_outline": [
+            "beat 1",
+            "beat 2",
+            "beat 3"
+          ],
+          "on_screen_text": [
+            "屏幕字 1",
+            "屏幕字 2"
+          ]
+        }
+      }
+    ]
+  },
+  "checker-auditor": {
+    "module": "checker-auditor",
+    "quality": {
+      "hook_strength": "pass|warn|fail",
+      "platform_fit": "pass|warn|fail",
+      "freshness_confidence": "pass|warn|fail",
+      "source_traceability": "pass|warn|fail",
+      "originality": "pass|warn|fail",
+      "anti_generic_tone": "pass|warn|fail",
+      "promise_payoff_match": "pass|warn|fail"
+    },
+    "issues": [
+      "列出真实问题"
+    ],
+    "escalate_to_audit": false,
+    "strongest_variant": "xiaohongshu|wechat|video-script",
+    "weakest_variant": "xiaohongshu|wechat|video-script",
+    "recommendation": "这里填写是否需要人工复核"
+  },
+  "summary": {
+    "produced": "已完成 6 阶段输出",
+    "remaining_validation": "事实、时间、平台规则是否最新",
+    "audit_recommended": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-08-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "真正让我轻松的不是更忙，而是把能批量的都批量了",
+  "core_topic": "批处理工作法",
+  "audience": "内容人、运营、行政、管理岗",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "工作变轻，不一定靠减少任务，很多时候靠批量处理",
+    "一件件做看似认真，其实很容易把脑子做散",
+    "批处理不是拖延，是保护专注力"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用任务一来就做的习惯切入。",
+      "强调批处理后整个人会轻很多。",
+      "结尾给一个今天就能试的批处理项。"
+    ],
+    "wechat": [
+      "讲哪些任务适合批处理，哪些不适合。",
+      "写成识别、归类、窗口、反馈机制。",
+      "结尾给一周试运行法。"
+    ],
+    "video-script": [
+      "开头就问你是不是所有事都一来就处理。",
+      "节奏清楚，适合一条条拆。",
+      "最后落在别让脑子一直起停。"
+    ]
+  }
+}

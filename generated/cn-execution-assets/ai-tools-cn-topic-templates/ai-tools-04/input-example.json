@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-04-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "我把报表第一轮分析交给 AI 后，终于不再盯着数字发呆",
+  "core_topic": "AI 报表解读与洞察提炼",
+  "audience": "运营、老板、业务分析初学者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "很多人不是不会看数据，是没人告诉你先看什么",
+    "AI 最适合做的不是拍板，是先翻译",
+    "报表劝退人的地方，往往是不知道从哪开始"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头写打开报表就想关的情绪。",
+      "强调对非分析岗也友好。",
+      "结尾给一个周报试用动作。"
+    ],
+    "wechat": [
+      "讲 AI 适合做哪一层，不适合哪一层。",
+      "正文可拆异常、解释、行动建议。",
+      "提醒业务判断不能外包。"
+    ],
+    "video-script": [
+      "第一句就说打开报表最痛苦。",
+      "语速稍快，像在复盘工作灾难。",
+      "最后收在终于知道该盯哪几个数。"
+    ]
+  }
+}

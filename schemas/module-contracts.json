@@ -1,0 +1,99 @@
+{
+  "router": {
+    "module": "router",
+    "platform": "string",
+    "track": "string",
+    "audience": "string",
+    "mode": "string",
+    "variants": ["string"],
+    "assumptions": ["string"]
+  },
+  "retriever": {
+    "module": "retriever",
+    "viral_pattern_logic": [
+      {
+        "hook": "string",
+        "pacing": "string",
+        "emotional_hinge": "string",
+        "cta_style": "string",
+        "scene_grounding": "string"
+      }
+    ],
+    "latest_topic_facts": [
+      {
+        "title": "string",
+        "source": "string",
+        "owner": "string",
+        "timestamp": "string",
+        "fact": "string"
+      }
+    ],
+    "platform_rule_updates": [
+      {
+        "platform": "string",
+        "timestamp": "string",
+        "owner": "string",
+        "rule": "string"
+      }
+    ]
+  },
+  "pattern-extractor": {
+    "module": "pattern-extractor",
+    "reusable_logic": [
+      {
+        "opening_hook_type": "string",
+        "narrative_pacing": "string",
+        "emotional_hinge": "string",
+        "cta_style": "string",
+        "scene_grounding_method": "string"
+      }
+    ]
+  },
+  "planner": {
+    "module": "planner",
+    "main_structure": ["string"],
+    "source_anchors": [
+      {
+        "title": "string",
+        "source": "string",
+        "timestamp": "string",
+        "owner": "string"
+      }
+    ],
+    "scenario_grounding": "string",
+    "variant_adaptations": [
+      {
+        "name": "string",
+        "angle": "string",
+        "notes": ["string"]
+      }
+    ]
+  },
+  "writer": {
+    "module": "writer",
+    "drafts": [
+      {
+        "variant": "string",
+        "title_candidates": ["string"],
+        "hashtags": ["string"],
+        "summary": "string",
+        "cover_copy": "string",
+        "body": "string"
+      }
+    ]
+  },
+  "checker-auditor": {
+    "module": "checker-auditor",
+    "quality": {
+      "timeliness": "pass|warn|fail",
+      "source_traceability": "pass|warn|fail",
+      "originality": "pass|warn|fail",
+      "compliance": "pass|warn|fail",
+      "anti_ai_tone": "pass|warn|fail",
+      "logic_continuity": "pass|warn|fail"
+    },
+    "issues": ["string"],
+    "escalate_to_audit": "boolean",
+    "recommendation": "string"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-09-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "我见过最容易起步的副业，不是最酷的，而是最容易被理解的",
+  "core_topic": "副业表达与价值主张",
+  "audience": "想做副业但表达不清的人",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "很多副业做不起来，不是产品不行，是别人没听懂",
+    "越容易理解的副业，越容易先成交",
+    "你说得越复杂，用户越不敢买"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头直接戳表达过度复杂。",
+      "少概念，多人话。",
+      "结尾给一句压缩表达的动作。"
+    ],
+    "wechat": [
+      "讲价值主张、沟通成本、理解门槛。",
+      "结尾适合给一句模板句式。",
+      "要像方法文，不像口号。"
+    ],
+    "video-script": [
+      "开头直接问别人真的懂你在卖什么吗。",
+      "要有一点敲醒感。",
+      "最后落在一句人话说明白。"
+    ]
+  }
+}

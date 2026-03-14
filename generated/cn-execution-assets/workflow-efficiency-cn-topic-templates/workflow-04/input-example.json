@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-04-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我不再被消息追着跑之后，才发现很多紧急根本不重要",
+  "core_topic": "消息管理与深度工作保护",
+  "audience": "办公室人群、远程团队、管理者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "你以为自己在及时响应，其实是在被消息牵着走",
+    "很多所谓紧急，只是别人不想等",
+    "真正高级的效率，不是秒回，是知道什么时候不回"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头直接打中消息一响心就乱的感受。",
+      "要有一点反常识冲击。",
+      "结尾给一个消息边界动作。"
+    ],
+    "wechat": [
+      "讲清响应、协作、深度工作的冲突。",
+      "适合写边界管理和时间窗口。",
+      "结尾给团队协作建议。"
+    ],
+    "video-script": [
+      "第一句就说不是所有消息都值得你停下来。",
+      "语气要有成年人的边界感。",
+      "最后落在会回复不等于要秒回。"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-02-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "我后来才明白，副业最值钱的不是做事，是把做事打包",
+  "core_topic": "服务打包与标准化交付",
+  "audience": "自由职业者、接单者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "赚不到更多，不是能力不够，是每次都从头做",
+    "服务一旦标准化，单价和效率才会一起上来",
+    "你卖的不是人力，是可复制结果"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头从每来一个客户都要重新解释切入。",
+      "突出标准化之后的轻松感。",
+      "结尾强调照这个框架打包服务。"
+    ],
+    "wechat": [
+      "拆服务项、交付物、边界、报价。",
+      "强调标准化带来的利润和复用。",
+      "结尾给一个服务清单思路。"
+    ],
+    "video-script": [
+      "开头先说最烦的工作瞬间。",
+      "多用短句和判断句。",
+      "最后落在人力变产品。"
+    ]
+  }
+}

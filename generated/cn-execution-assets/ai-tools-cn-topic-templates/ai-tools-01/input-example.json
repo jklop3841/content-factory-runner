@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-01-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "我把最烦的一段重复工作交给 AI 后，终于没那么想下班就躺平了",
+  "core_topic": "AI 会议纪要与待办拆解",
+  "audience": "上班族、项目经理、运营",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "真正累人的不是开会，是会后那一堆整理",
+    "不是我变勤奋了，是我终于不自己抄纪要了",
+    "这类 AI 最值钱的不是总结，是顺手把待办也理出来"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头直接上会后补纪要的崩溃场景。",
+      "多用以前和现在的对比句式。",
+      "结尾强调收藏后能立刻照搬。"
+    ],
+    "wechat": [
+      "讲清原流程卡点和新流程机制。",
+      "不要只夸工具，要写适用边界。",
+      "结尾给最小配置示例。"
+    ],
+    "video-script": [
+      "第一句就要有动作感和压迫感。",
+      "多切会议、文档、待办三个画面。",
+      "最后一句收在终于不用自己补。"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-05-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "很多人副业起不来，不是没能力，是没有一个能先卖出去的小产品",
+  "core_topic": "数字产品最小可售版本",
+  "audience": "创作者、独立开发者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "别一上来做大课，先做一个能卖的小东西",
+    "能先收钱的小产品，比完美大产品更重要",
+    "先卖出去，再慢慢扩，不丢人，反而更聪明"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头写准备很久却一直没发售。",
+      "突出小产品的现实可行性。",
+      "结尾鼓励先做最小可卖版本。"
+    ],
+    "wechat": [
+      "讲清 MVP、验证、定价、反馈闭环。",
+      "解释为什么小更容易起步。",
+      "结尾给一个拆小方法。"
+    ],
+    "video-script": [
+      "第一句就说很多人不是做不出来，是不敢先卖小的。",
+      "语气像拆羞耻感。",
+      "最后落在先卖。"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "user_intent": "Create content for Xiaohongshu and WeChat about turning an AI agent workspace template pack into a working zero-dependency system that is reusable and easy to hand off.",
+  "platform": "",
+  "track": "AI tools",
+  "audience": "independent builders and content operators",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat"
+  ],
+  "topic_facts": [
+    {
+      "title": "Agent Factory workspace can be rebuilt from a dependency-free baseline pack",
+      "source": "local baseline",
+      "owner": "user workspace",
+      "timestamp": "2026-03-12",
+      "fact": "The workflow starts from PRD, SPEC, TASK CARD, and HANDOFF before real scaffolding."
+    },
+    {
+      "title": "Content Factory baseline defines six modules",
+      "source": "content-factory-baseline-v0.1.0.zip",
+      "owner": "baseline pack",
+      "timestamp": "2026-03-11",
+      "fact": "The modules are router, retriever, pattern extractor, planner, writer, and checker/auditor."
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "Lead with a counter-intuitive claim",
+      "pacing": "problem to mechanism to execution",
+      "emotional_hinge": "from chaos to control",
+      "cta_style": "invite save and reuse",
+      "scene_grounding": "start from a real operator workflow"
+    }
+  ],
+  "platform_rules": [
+    {
+      "platform": "xiaohongshu",
+      "timestamp": "2026-03-12",
+      "owner": "manual",
+      "rule": "Open faster with the scenario and conclusion."
+    },
+    {
+      "platform": "wechat",
+      "timestamp": "2026-03-12",
+      "owner": "manual",
+      "rule": "Allow fuller structured explanation and section headings."
+    }
+  ]
+}

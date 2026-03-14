@@ -1,0 +1,50 @@
+{
+  "user_intent": "Create a viral content pack about why AI workflows should start from a reusable baseline instead of one-off prompting.",
+  "core_topic": "AI workflow baseline",
+  "audience": "independent builders, operators, and creator-educators",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "topic_facts": [
+    {
+      "title": "A reusable workflow is more valuable than a one-off prompt",
+      "source": "local baseline",
+      "owner": "workspace",
+      "timestamp": "2026-03-12",
+      "fact": "A workflow that preserves stages, source anchors, and audit steps can be reused and handed off."
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "Start with a sharp counter-intuitive claim",
+      "tension_pattern": "messy old way versus reusable new way",
+      "pacing": "hook, contrast, mechanism, payoff",
+      "cta_logic": "save this and reuse it later",
+      "scene_entry": "show a real creator or operator moment first"
+    }
+  ],
+  "platform_rules": [
+    {
+      "platform": "xiaohongshu",
+      "timestamp": "2026-03-12",
+      "owner": "manual",
+      "rule": "Open with the result or conflict in the first lines."
+    },
+    {
+      "platform": "wechat",
+      "timestamp": "2026-03-12",
+      "owner": "manual",
+      "rule": "Support the main thesis with mechanism and structured sections."
+    },
+    {
+      "platform": "video-script",
+      "timestamp": "2026-03-12",
+      "owner": "manual",
+      "rule": "Keep spoken rhythm and visible scene beats."
+    }
+  ]
+}

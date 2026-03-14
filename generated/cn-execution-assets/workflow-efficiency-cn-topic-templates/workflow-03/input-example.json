@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-03-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我终于不怕任务堆积了，因为我先改了任务入口",
+  "core_topic": "任务入口统一与 inbox 机制",
+  "audience": "待办爆炸的人、管理岗、创作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "任务乱，不是因为太多，是入口太散",
+    "真正让人崩的是你根本不知道任务从哪冒出来",
+    "任务系统第一步不是排序，是先有统一入口"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用微信一条、便签一条、脑子里还有三条的混乱感切入。",
+      "语言要有生活感。",
+      "结尾强调先别排优先级，先统一入口。"
+    ],
+    "wechat": [
+      "适合写任务进入、清洗、分发机制。",
+      "让读者理解入口统一比工具更重要。",
+      "结尾给 inbox 步骤。"
+    ],
+    "video-script": [
+      "开头就丢混乱场景。",
+      "语气像指出一个隐藏关键点。",
+      "最后落在入口不统一后面都白搭。"
+    ]
+  }
+}

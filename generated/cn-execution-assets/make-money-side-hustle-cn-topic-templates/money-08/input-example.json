@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-08-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "真正稳定的副业，不是爆单那一次，而是第二次还能卖出去",
+  "core_topic": "副业复购与重复成交机制",
+  "audience": "自由职业者、个体经营者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "一次成交不难，难的是客户还愿意再来",
+    "稳定赚钱靠的不是爆发，是重复成交",
+    "你不是每次重新找客户，而是想办法让老客户回来"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头打破爆单幻觉。",
+      "强调长期感和可持续。",
+      "结尾用别只盯首单收口。"
+    ],
+    "wechat": [
+      "拆成交、交付、复购、转介绍链路。",
+      "让读者看到稳定化逻辑。",
+      "结尾给一个后续动作建议。"
+    ],
+    "video-script": [
+      "开头就否定爆一次就是成功。",
+      "语气像纠偏。",
+      "最后落在稳定才是安全感。"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-09-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "我把 PPT 初稿交给 AI 后，终于不用从 0 排到凌晨",
+  "core_topic": "AI 演示文稿结构与初稿生成",
+  "audience": "汇报党、销售、咨询、培训从业者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "PPT 最折磨人的不是美化，是第一版结构",
+    "AI 先帮我搭框架，我再去美化，完全不是一个难度",
+    "你不是在做 PPT，你是在跟空白页打架"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头就写临时赶 PPT 加班。",
+      "前后对比一定要明显。",
+      "结尾突出救命感。"
+    ],
+    "wechat": [
+      "讲逻辑骨架、信息层级、视觉后置。",
+      "强调 AI 帮结构，不替代判断。",
+      "结尾给汇报准备顺序。"
+    ],
+    "video-script": [
+      "第一句就点出领导催 PPT。",
+      "句子短、节奏快。",
+      "最后收在先有框架。"
+    ]
+  }
+}

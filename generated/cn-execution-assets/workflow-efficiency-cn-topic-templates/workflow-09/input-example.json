@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-09-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我把资料管理改了之后，终于不再花时间找自己找过的东西",
+  "core_topic": "资料归档与检索效率",
+  "audience": "研究者、内容人、知识工作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "资料难找，不是没存，是存了也找不到",
+    "管理资料真正关键的不是收集，是回找速度",
+    "你不是缺信息，你是缺一套能找回信息的结构"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用明明存过就是找不到的崩溃感。",
+      "多写能直接照搬的归档思路。",
+      "结尾鼓励先整理一个文件夹逻辑。"
+    ],
+    "wechat": [
+      "讲分类、命名、索引、回找场景。",
+      "重点是结构，不是工具。",
+      "结尾给命名规则。"
+    ],
+    "video-script": [
+      "第一句就说最浪费时间的是重复找同一份资料。",
+      "画面感可以是文件夹乱和搜索失败。",
+      "最后落在资料系统是第二生产力。"
+    ]
+  }
+}

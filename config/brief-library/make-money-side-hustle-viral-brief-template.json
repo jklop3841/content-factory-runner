@@ -1,0 +1,64 @@
+{
+  "template_name": "make-money-side-hustle-viral-brief",
+  "category": "make-money-side-hustle",
+  "use_case": "Create viral content around monetizable methods, side-income workflows, service packages, or repeatable digital products.",
+  "user_intent": "Create a viral content pack about a side-hustle or money-making method that feels realistic and executable.",
+  "core_topic": "Replace with the side-hustle method or monetization path",
+  "audience": "side-hustlers, freelancers, solo builders, creators who want practical income paths",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "This is not passive income, it is structured repeatable income",
+    "A realistic side-hustle starts with one offer, not ten ideas",
+    "Most people fail because they never package the workflow",
+    "The money is in the process, not the inspiration"
+  ],
+  "product_or_offer": {
+    "name": "Replace with offer or side-hustle type",
+    "type": "service | pack | product | workflow",
+    "payoff": "What the user can earn, save, or launch faster"
+  },
+  "topic_facts": [
+    {
+      "title": "Replace with a realistic business fact",
+      "source": "own case, invoice data, public pricing, or documented workflow",
+      "owner": "operator",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "A grounded fact about effort, pricing, demand, or conversion"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "Start from a money frustration or failed old attempt",
+      "tension_pattern": "random hustle chaos versus one structured offer",
+      "pacing": "hook, disillusionment, mechanism, monetization payoff",
+      "cta_logic": "save this and map your own offer",
+      "scene_entry": "start from a common income anxiety moment"
+    }
+  ],
+  "platform_rules": [
+    {
+      "platform": "xiaohongshu",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Open with a concrete money angle, but keep it believable and specific."
+    },
+    {
+      "platform": "wechat",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Use a stronger logic chain around offer, audience, pricing, and repeatability."
+    },
+    {
+      "platform": "video-script",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Use a tension-first spoken opening and a visible practical path."
+    }
+  ]
+}

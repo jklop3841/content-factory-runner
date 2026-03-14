@@ -1,0 +1,111 @@
+{
+  "router": {
+    "module": "router",
+    "core_topic": "string",
+    "goal": "traffic|saves|shares|conversion|authority",
+    "audience": "string",
+    "mode": "string",
+    "variants": ["xiaohongshu|wechat|video-script"],
+    "assumptions": ["string"]
+  },
+  "retriever": {
+    "module": "retriever",
+    "fresh_topic_facts": [
+      {
+        "title": "string",
+        "source": "string",
+        "owner": "string",
+        "timestamp": "string",
+        "fact": "string"
+      }
+    ],
+    "traffic_logic_examples": [
+      {
+        "hook": "string",
+        "tension_pattern": "string",
+        "pacing": "string",
+        "cta_logic": "string",
+        "scene_entry": "string"
+      }
+    ],
+    "platform_constraints": [
+      {
+        "platform": "string",
+        "timestamp": "string",
+        "owner": "string",
+        "rule": "string"
+      }
+    ]
+  },
+  "pattern-extractor": {
+    "module": "pattern-extractor",
+    "reusable_logic": [
+      {
+        "hook_mechanic": "string",
+        "tension_pattern": "string",
+        "pacing_rhythm": "string",
+        "scene_entry_method": "string",
+        "cta_logic": "string"
+      }
+    ]
+  },
+  "planner": {
+    "module": "planner",
+    "main_spine": ["string"],
+    "source_anchors": [
+      {
+        "title": "string",
+        "source": "string",
+        "timestamp": "string"
+      }
+    ],
+    "promise": "string",
+    "payoff": "string",
+    "variant_adaptations": [
+      {
+        "variant": "xiaohongshu|wechat|video-script",
+        "angle": "string",
+        "hook_direction": "string",
+        "structure_notes": ["string"]
+      }
+    ]
+  },
+  "writer": {
+    "module": "writer",
+    "drafts": [
+      {
+        "variant": "xiaohongshu|wechat|video-script",
+        "title_candidates": ["string"],
+        "hook_candidates": ["string"],
+        "final_angle": "string",
+        "body": "string",
+        "cta": "string",
+        "supporting_fields": {
+          "hashtags": ["string"],
+          "cover_copy": "string",
+          "summary": "string",
+          "section_headers": ["string"],
+          "beat_outline": ["string"],
+          "on_screen_text": ["string"]
+        }
+      }
+    ]
+  },
+  "checker-auditor": {
+    "module": "checker-auditor",
+    "quality": {
+      "hook_strength": "pass|warn|fail",
+      "platform_fit": "pass|warn|fail",
+      "freshness_confidence": "pass|warn|fail",
+      "source_traceability": "pass|warn|fail",
+      "originality": "pass|warn|fail",
+      "anti_generic_tone": "pass|warn|fail",
+      "promise_payoff_match": "pass|warn|fail"
+    },
+    "issues": ["string"],
+    "escalate_to_audit": "boolean",
+    "strongest_variant": "string",
+    "weakest_variant": "string",
+    "recommendation": "string"
+  }
+}

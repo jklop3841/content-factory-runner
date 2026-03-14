@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-03-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "这个独立开发案例最值得学的，不是技术，而是它怎么改定位",
+  "core_topic": "产品定位转向案例",
+  "audience": "独立开发者、产品人、品牌经营者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "很多产品转折点，不在开发，而在重新定义自己是谁",
+    "定位一改，后面的功能和内容才会顺",
+    "不是技术不够，是一开始说错了自己"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头先拉出原来想错了的反差。",
+      "强调定位改变后的清晰感。",
+      "结尾用先想清楚你是谁收口。"
+    ],
+    "wechat": [
+      "写清定位变化前后。",
+      "适合按问题、判断、转向、结果组织。",
+      "结尾给一个定位检查问题。"
+    ],
+    "video-script": [
+      "第一句就说最值钱的不是技术升级。",
+      "节奏像讲一个转折故事。",
+      "最后落在定位不对努力白费。"
+    ]
+  }
+}

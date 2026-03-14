@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-01-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我后来不再靠自律工作了，我开始靠系统",
+  "core_topic": "自律转系统的工作方式升级",
+  "audience": "上班族、管理者、自由职业者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "很多效率问题，不是意志力问题，是系统问题",
+    "你以为自己不够自律，可能只是流程太烂",
+    "从靠状态，到靠系统，是工作变稳的分水岭"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头直接击中总觉得自己不够自律的情绪。",
+      "突出以前靠状态、现在靠系统的反差。",
+      "结尾给一个今晚就能改的动作。"
+    ],
+    "wechat": [
+      "讲清系统替代自律的逻辑。",
+      "适合拆决策、节奏、复盘三个维度。",
+      "结尾给最小系统动作。"
+    ],
+    "video-script": [
+      "第一句就否定自律不够这类老说法。",
+      "语气要像点醒人。",
+      "最后落在你需要的是系统。"
+    ]
+  }
+}

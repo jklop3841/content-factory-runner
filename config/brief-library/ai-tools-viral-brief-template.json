@@ -1,0 +1,64 @@
+{
+  "template_name": "ai-tools-viral-brief",
+  "category": "AI tools",
+  "use_case": "Promote or analyze an AI tool, workflow, agent, or automation product with strong save and share potential.",
+  "user_intent": "Create a viral content pack about an AI tool or AI workflow that gives users a clear leverage gain.",
+  "core_topic": "Replace with the tool, workflow, or agent topic",
+  "audience": "independent builders, creators, operators, knowledge workers",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "Most people are still doing this manually",
+    "This tool replaces a frustrating workflow",
+    "One workflow changed my output speed",
+    "The real value is not the tool, it is the system it unlocks"
+  ],
+  "product_or_offer": {
+    "name": "Replace with tool name",
+    "type": "tool | workflow | agent | automation",
+    "payoff": "What measurable or visible gain the user gets"
+  },
+  "topic_facts": [
+    {
+      "title": "Replace with a grounded tool fact",
+      "source": "official docs or tested workflow",
+      "owner": "vendor or operator",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "One source-traceable fact about the tool or workflow"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "Lead with a painful manual process and a better replacement",
+      "tension_pattern": "manual old way versus leveraged new way",
+      "pacing": "hook, pain, mechanism, payoff",
+      "cta_logic": "save this for when you rebuild your workflow",
+      "scene_entry": "show a real work moment first"
+    }
+  ],
+  "platform_rules": [
+    {
+      "platform": "xiaohongshu",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Open with a concrete outcome, shortcut, or time-saving claim."
+    },
+    {
+      "platform": "wechat",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Explain what the tool actually changes in the workflow, not just that it is useful."
+    },
+    {
+      "platform": "video-script",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Use a before-versus-after scene and keep each line easy to speak."
+    }
+  ]
+}

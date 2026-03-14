@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-05-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "很多独立开发产品死得很安静，因为从来没形成复盘闭环",
+  "core_topic": "产品迭代复盘与学习闭环",
+  "audience": "独立开发者、持续迭代型创作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "产品做着做着没声音了，很多时候不是没机会，是没复盘",
+    "没有复盘的迭代，很容易只是忙",
+    "你不记录判断，下一次还会踩同一个坑"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头说做了很多但越来越没感觉。",
+      "让人意识到复盘是救命，不是形式。",
+      "结尾鼓励先写一次产品周复盘。"
+    ],
+    "wechat": [
+      "写数据、判断、动作、结果四层。",
+      "更像方法论文章。",
+      "结尾给复盘模板。"
+    ],
+    "video-script": [
+      "第一句就说很多产品不是死于错误，是死于没回头看。",
+      "语气冷静复盘。",
+      "最后落在复盘是主流程。"
+    ]
+  }
+}

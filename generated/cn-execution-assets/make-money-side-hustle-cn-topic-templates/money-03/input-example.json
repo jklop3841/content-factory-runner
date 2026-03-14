@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-03-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "不是你不适合做知识付费，是你卖得太虚了",
+  "core_topic": "知识付费选题与产品化",
+  "audience": "内容创作者、咨询型个体",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "卖不出去，不一定是没人要，可能是你讲得太空",
+    "用户买的不是知识，是更快解决问题的路径",
+    "知识产品最怕的不是便宜，是没有结果感"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头写讲了很多却没人买的失落感。",
+      "多用人话，少用价值体系这类空词。",
+      "结尾鼓励重新包装主题。"
+    ],
+    "wechat": [
+      "讲结果感、交付感、信任感。",
+      "不要只批评，要给改法。",
+      "可按用户为什么不买推进。"
+    ],
+    "video-script": [
+      "第一句就点破卖得太虚。",
+      "语速稍快，像拆误区。",
+      "最后落在把抽象改具体。"
+    ]
+  }
+}

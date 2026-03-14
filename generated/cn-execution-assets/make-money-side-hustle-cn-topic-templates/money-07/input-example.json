@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-07-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "如果你副业总是坚持不下去，问题可能不是懒，是回报路径太远",
+  "core_topic": "副业短反馈机制",
+  "audience": "副业新手、执行力焦虑人群",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "坚持不下去，有时候不是意志差，是反馈太慢",
+    "副业第一件要设计的，不是梦想，是小回报",
+    "如果一件事三个月后才见结果，大多数人都会掉队"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头给做着做着就断了的共鸣。",
+      "解释反馈机制时尽量口语化。",
+      "结尾给一个短周期动作。"
+    ],
+    "wechat": [
+      "讲长期目标与短反馈的关系。",
+      "写成可执行方法。",
+      "结尾给 7 天或 14 天样例。"
+    ],
+    "video-script": [
+      "开头就说坚持不住可能不怪你。",
+      "语气像安抚又点醒。",
+      "最后落在先尝到一点结果。"
+    ]
+  }
+}

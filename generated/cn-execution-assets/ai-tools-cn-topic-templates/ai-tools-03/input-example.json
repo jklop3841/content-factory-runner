@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-03-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "原来做内容最累的不是写，是每次都从空白开始",
+  "core_topic": "AI 内容工厂与选题到成稿流程",
+  "audience": "自媒体、操盘手、品牌内容团队",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "不是不会写，是没有底盘",
+    "一个能复用的内容流程，比 100 个 prompt 更值钱",
+    "从空白到成稿，中间最该被系统接管"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头先写内容焦虑和空白页痛感。",
+      "强化以前靠灵感、现在靠流程的反差。",
+      "结尾强调这套链路值得收藏。"
+    ],
+    "wechat": [
+      "把模块拆开讲，读者才会信。",
+      "强调复用、交接、审计的长期价值。",
+      "适合用小标题递进。"
+    ],
+    "video-script": [
+      "一句话点破：很多人不是没内容，是每次重来。",
+      "快速切选题、搜资料、写稿、返工画面。",
+      "最后落在终于不乱了。"
+    ]
+  }
+}

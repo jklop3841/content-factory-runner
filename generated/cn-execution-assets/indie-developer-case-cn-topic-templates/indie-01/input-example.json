@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-01-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "很多独立开发者卡住，不是不会做产品，是没人看到",
+  "core_topic": "独立开发者的分发困境",
+  "audience": "独立开发者、技术创作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "做产品不难，难的是有人看见",
+    "很多独立开发者以为问题在功能，其实问题在分发",
+    "没有分发的产品，很容易一直自我感动"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头直接写做了很久但几乎没人知道。",
+      "要有一点戳醒感，但别太打击人。",
+      "结尾落在产品和分发要一起设计。"
+    ],
+    "wechat": [
+      "写产品、分发、验证之间的关系。",
+      "不要停留在鸡汤。",
+      "结尾给一个最小分发动作。"
+    ],
+    "video-script": [
+      "开头一句就点破输在没人看到。",
+      "像在纠偏，不像在安慰。",
+      "最后落在先让人看见。"
+    ]
+  }
+}

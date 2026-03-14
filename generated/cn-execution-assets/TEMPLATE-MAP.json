@@ -1,0 +1,96 @@
+{
+  "families": [
+    {
+      "family_id": "ai-tools-cn-topic-templates",
+      "category": "AI工具类爆款",
+      "path": "D:/AI/backlup/01-projects/content-factory-runner/generated/cn-execution-assets/ai-tools-cn-topic-templates",
+      "best_for": [
+        "AI tool launches",
+        "AI workflow upgrades",
+        "agent automation stories",
+        "tool-driven productivity hooks"
+      ],
+      "template_ids": [
+        "ai-tools-01",
+        "ai-tools-02",
+        "ai-tools-03",
+        "ai-tools-04",
+        "ai-tools-05",
+        "ai-tools-06",
+        "ai-tools-07",
+        "ai-tools-08",
+        "ai-tools-09",
+        "ai-tools-10"
+      ]
+    },
+    {
+      "family_id": "make-money-side-hustle-cn-topic-templates",
+      "category": "赚钱副业类爆款",
+      "path": "D:/AI/backlup/01-projects/content-factory-runner/generated/cn-execution-assets/make-money-side-hustle-cn-topic-templates",
+      "best_for": [
+        "side hustle offers",
+        "service monetization",
+        "knowledge product sales",
+        "freelancer conversion angles"
+      ],
+      "template_ids": [
+        "money-01",
+        "money-02",
+        "money-03",
+        "money-04",
+        "money-05",
+        "money-06",
+        "money-07",
+        "money-08",
+        "money-09",
+        "money-10"
+      ]
+    },
+    {
+      "family_id": "workflow-efficiency-cn-topic-templates",
+      "category": "工作流效率类爆款",
+      "path": "D:/AI/backlup/01-projects/content-factory-runner/generated/cn-execution-assets/workflow-efficiency-cn-topic-templates",
+      "best_for": [
+        "workflow redesign",
+        "SOP and system content",
+        "productivity and focus content",
+        "task and information management"
+      ],
+      "template_ids": [
+        "workflow-01",
+        "workflow-02",
+        "workflow-03",
+        "workflow-04",
+        "workflow-05",
+        "workflow-06",
+        "workflow-07",
+        "workflow-08",
+        "workflow-09",
+        "workflow-10"
+      ]
+    },
+    {
+      "family_id": "indie-developer-case-cn-topic-templates",
+      "category": "独立开发者案例类爆款",
+      "path": "D:/AI/backlup/01-projects/content-factory-runner/generated/cn-execution-assets/indie-developer-case-cn-topic-templates",
+      "best_for": [
+        "indie developer lessons",
+        "product launch retrospectives",
+        "distribution and positioning stories",
+        "solo builder case studies"
+      ],
+      "template_ids": [
+        "indie-01",
+        "indie-02",
+        "indie-03",
+        "indie-04",
+        "indie-05",
+        "indie-06",
+        "indie-07",
+        "indie-08",
+        "indie-09",
+        "indie-10"
+      ]
+    }
+  ]
+}

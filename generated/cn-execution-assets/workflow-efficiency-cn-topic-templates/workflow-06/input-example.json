@@ -1,0 +1,54 @@
+{
+  "brief_id": "workflow-06-sample",
+  "category": "工作流效率类爆款",
+  "user_intent": "我把每周复盘固定下来后，很多问题终于不再反复出现",
+  "core_topic": "周复盘机制与问题闭环",
+  "audience": "管理岗、项目负责人、成长型个体",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "不复盘，很多问题会伪装成偶发",
+    "复盘最重要的不是回顾成绩，是抓重复性错误",
+    "每周一次小复盘，比三个月一次大反思更有用"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头说同样的问题为什么总在发生。",
+      "强调复盘不是形式，是少踩坑。",
+      "结尾给一个简单复盘提问模板。"
+    ],
+    "wechat": [
+      "拆回顾、归因、调整、验证四步。",
+      "更像方法文，不像情绪文。",
+      "结尾给周复盘结构。"
+    ],
+    "video-script": [
+      "第一句就说很多问题不是新问题，是旧问题没复盘。",
+      "语气成熟稳定。",
+      "最后收在每周花 20 分钟也值。"
+    ]
+  }
+}

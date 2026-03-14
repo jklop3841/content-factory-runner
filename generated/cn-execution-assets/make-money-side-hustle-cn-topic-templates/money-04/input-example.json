@@ -1,0 +1,54 @@
+{
+  "brief_id": "money-04-sample",
+  "category": "赚钱副业类爆款",
+  "user_intent": "我做副业最重要的一步，不是开始接单，而是先学会拒绝烂单",
+  "core_topic": "副业接单筛选与客户边界",
+  "audience": "自由职业者、副业服务者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "赚不到钱，有时不是客户少，是烂单太多",
+    "副业越想做轻，越要先会筛客户",
+    "很多人不是被工作累坏，是被低质量合作拖垮"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头写被反复改稿或压价的场景。",
+      "情绪真实，但别只吐槽。",
+      "结尾给红旗客户信号。"
+    ],
+    "wechat": [
+      "写筛选机制、客户画像、边界设置。",
+      "正文适合用红旗信号组织。",
+      "一定给判断框架。"
+    ],
+    "video-script": [
+      "开头就讲一单看似赚钱实际很亏。",
+      "保持经验复盘感。",
+      "最后落在不是什么单都要接。"
+    ]
+  }
+}

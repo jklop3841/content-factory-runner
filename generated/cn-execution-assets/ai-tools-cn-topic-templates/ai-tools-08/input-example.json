@@ -1,0 +1,54 @@
+{
+  "brief_id": "ai-tools-08-sample",
+  "category": "AI工具类爆款",
+  "user_intent": "我终于把碎片灵感收拢了，因为 AI 帮我搭了第二大脑",
+  "core_topic": "AI 笔记整理与知识库归档",
+  "audience": "创作者、研究者、知识工作者",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "saves",
+  "angle_candidates": [
+    "很多人不是没想法，是想法太碎",
+    "最崩溃的不是记不下来，是记了也找不到",
+    "第二大脑最值钱的步骤，其实是归档"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "用灵感满天飞的日常切入。",
+      "多写终于找得到的爽感。",
+      "结尾强调照搬结构。"
+    ],
+    "wechat": [
+      "把采集、归档、检索、复用写成闭环。",
+      "适合讲系统而不是单个功能。",
+      "结尾落到写作或决策复用。"
+    ],
+    "video-script": [
+      "开头一句就说明明记过却找不到。",
+      "画面感要强。",
+      "最后收在脑子终于没那么乱。"
+    ]
+  }
+}

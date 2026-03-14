@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-02-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "我见过最可惜的产品，不是做得差，是做得太晚才开始问用户",
+  "core_topic": "用户验证过晚",
+  "audience": "独立开发者、创业者、产品经理",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "很多返工不是能力问题，是验证太晚",
+    "你越晚问用户，后面的改动成本越高",
+    "独立开发最危险的不是做慢，是做对自己"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用做了很久用户一句话全推翻切入。",
+      "强调真实挫败和复盘价值。",
+      "结尾鼓励先做小验证。"
+    ],
+    "wechat": [
+      "拆假设、验证、反馈、调整。",
+      "讲清为什么要前置。",
+      "结尾给验证路径。"
+    ],
+    "video-script": [
+      "第一句就说最贵的 bug 叫没问过用户。",
+      "语气要有教训感。",
+      "最后落在别闭门造车。"
+    ]
+  }
+}

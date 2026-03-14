@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-07-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "这个独立开发案例真正厉害的，不是产品功能，而是它怎么找到第一批人",
+  "core_topic": "第一批用户获取案例",
+  "audience": "独立开发者、运营意识薄弱的技术人",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "第一批用户怎么来，常常决定产品后面怎么长",
+    "很多人只盯产品，却没设计第一批流量",
+    "最难的不是做完产品，是做完之后有人愿意试"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头先写产品做完最尴尬的一刻：没人试。",
+      "强调第一批用户的重要性。",
+      "结尾鼓励先想清第一批人从哪里来。"
+    ],
+    "wechat": [
+      "可按渠道、内容、关系、反馈链展开。",
+      "重点是路径，不是结果炫耀。",
+      "结尾给首批用户寻找框架。"
+    ],
+    "video-script": [
+      "开头直接问第一批人从哪来。",
+      "像建设性复盘。",
+      "最后落在用户获取不是上线后的事。"
+    ]
+  }
+}

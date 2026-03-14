@@ -1,0 +1,54 @@
+{
+  "brief_id": "indie-10-sample",
+  "category": "独立开发者案例类爆款",
+  "user_intent": "我最佩服的独立开发者，不是最会做功能的，而是最会砍功能的",
+  "core_topic": "功能取舍与产品聚焦",
+  "audience": "产品开发者、功能型思维过重的人",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "shares",
+  "angle_candidates": [
+    "会做加法不稀奇，会做减法才难",
+    "产品能不能清晰，常常取决于你敢不敢砍",
+    "聚焦不是少做，是做准"
+  ],
+  "topic_facts": [
+    {
+      "title": "请替换成真实事实标题",
+      "source": "请替换成真实来源",
+      "owner": "请替换成来源主体",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "请替换成真实且可追溯的事实"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "请替换成你参考过的强开头结构",
+      "tension_pattern": "请替换成冲突推进方式",
+      "pacing": "请替换成节奏描述",
+      "cta_logic": "请替换成 CTA 逻辑",
+      "scene_entry": "请替换成具体场景切入口"
+    }
+  ],
+  "platform_rules": {
+    "xiaohongshu": [
+      "开头用功能越做越多但产品越来越糊的场景。",
+      "反差要强，语气可以狠一点。",
+      "结尾鼓励先砍一个边缘功能。"
+    ],
+    "wechat": [
+      "写资源、定位、用户理解成本。",
+      "按为什么砍、砍什么、怎么判断组织。",
+      "结尾给功能取舍清单。"
+    ],
+    "video-script": [
+      "第一句就说最会做产品的人往往最会删。",
+      "判断感强，不用太多解释。",
+      "最后落在聚焦才是做准。"
+    ]
+  }
+}

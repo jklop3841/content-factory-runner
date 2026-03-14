@@ -1,0 +1,64 @@
+{
+  "template_name": "indie-developer-case-viral-brief",
+  "category": "indie-developer-case",
+  "use_case": "Create viral content around solo builder cases, product iteration stories, distribution lessons, or build-in-public style narrative with a clear takeaway.",
+  "user_intent": "Create a viral content pack about an indie developer case that feels concrete, instructive, and worth sharing.",
+  "core_topic": "Replace with the indie developer case, product, or build lesson",
+  "audience": "indie developers, solo makers, micro-SaaS builders, technical creators",
+  "mode": "controlled-step",
+  "variants": [
+    "xiaohongshu",
+    "wechat",
+    "video-script"
+  ],
+  "goal": "authority",
+  "angle_candidates": [
+    "The lesson was not technical, it was positioning",
+    "The product changed after one uncomfortable insight",
+    "The build failed until distribution became part of the product",
+    "This case matters because it shows the real bottleneck"
+  ],
+  "product_or_offer": {
+    "name": "Replace with product or case name",
+    "type": "case-study | product | launch | lesson",
+    "payoff": "What readers can learn, avoid, or apply"
+  },
+  "topic_facts": [
+    {
+      "title": "Replace with a grounded case fact",
+      "source": "builder notes, launch metrics, public postmortem, or direct documentation",
+      "owner": "founder or operator",
+      "timestamp": "YYYY-MM-DD",
+      "fact": "One factual detail about launch, build, distribution, or learning"
+    }
+  ],
+  "pattern_examples": [
+    {
+      "hook": "Start from an unexpected lesson or failure point",
+      "tension_pattern": "what looked like the bottleneck versus the real bottleneck",
+      "pacing": "hook, context, turning point, lesson, takeaway",
+      "cta_logic": "save this as a build reminder",
+      "scene_entry": "start from a real launch, coding, or customer moment"
+    }
+  ],
+  "platform_rules": [
+    {
+      "platform": "xiaohongshu",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Lead with the sharpest lesson or turnaround, not the full background."
+    },
+    {
+      "platform": "wechat",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Give enough context for the reader to understand why the lesson matters."
+    },
+    {
+      "platform": "video-script",
+      "timestamp": "YYYY-MM-DD",
+      "owner": "manual",
+      "rule": "Use a cinematic build-or-launch scene and keep the lesson audible and direct."
+    }
+  ]
+}
